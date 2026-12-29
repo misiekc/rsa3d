@@ -29,12 +29,12 @@ The program has multiple modes, which has to be specified as the first positiona
   and stores in another, output file. It can be used to verify that periodic boundary conditions are properly applied or generate periodic packing image
 
 Moreover, each mode accepts position-agnostic options to set parameters:
-* `-f [input file]` - loads parameters from the input file specified. An example input file can be found in `polygonRSA/input.txt`
+* `-f [input file]` - loads parameters from the input file specified. An example input file can be found in `input.txt` in the project root
 * `-i` - reads parameters from stdin. Note, that it has to receive EOF (`Ctrl+D`) to stop reading
-* `-paramName paramValue` - can be used to change parameter values directly from the command line
+* `-paramName=paramValue` - can be used to change parameter values directly from the command line
 
-Parameters can be read from multiple files and set using `-paramName paramValue` with the same keys - new values always override those specified earlier. All
-unspecified parameters acquire their default values - see `polygonRSA/Parameters.h`.
+Parameters can be read from multiple files and set using `-paramName=paramValue` with the same keys - new values always override those specified earlier. All
+unspecified parameters acquire their default values - see `rsa3d/Parameters.h`.
 
 ### Output
 
