@@ -85,7 +85,7 @@ double Polysphere::mcArea(size_t mcTrials){
         double y = (2.0 * rnd.nextValue() - 1.0) * maxSize;
         double z = (2.0 * rnd.nextValue() - 1.0) * maxSize;
         for(size_t index = 0; index < Polysphere::sphereR.size(); index++){
-            Vector<3> coordinates = Polysphere::sphereCentre[i];
+            Vector<3> coordinates = Polysphere::sphereCentre[index];
             double dx = coordinates[0] - x;
             double dy = coordinates[1] - y;
             double dz = coordinates[2] - z;
