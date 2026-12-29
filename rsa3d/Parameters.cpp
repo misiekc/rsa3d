@@ -13,7 +13,7 @@
 #include <iomanip>
 
 
-Parameters::Parameters(std::istream &stream) {
+Parameters::Parameters(std::istream &stream) : Parameters() {
 	auto config = Config::parse(stream, '=', true);
 	for (const auto &key : config.getKeys()){
 		if (key == "maxTriesWithoutSuccess") 	        this->maxTriesWithoutSuccess = config.getUnsignedLongLong(key);
